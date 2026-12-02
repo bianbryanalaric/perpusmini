@@ -24,7 +24,7 @@
 ## Mockup
 
 ### 1. Menu Beranda
-![Mockup Beranda](mockup/01-beranda.jpg)
+![](mockup/01-beranda.jpg)
 *Keterangan: Menampilkan ringkasan jumlah buku, buku tersedia, buku dipinjam, akses cepat, dan aktivitas terbaru.*
 
 ### 2. Menu Tambah Data Buku
