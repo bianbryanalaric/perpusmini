@@ -23,44 +23,44 @@
 ## Mockup
 
 ### Beranda
-![](<Cuplikan layar 2026-12-02 162807.png>)
+![](<mockup/Cuplikan layar 2026-12-02 162807.png>)
 
 ### Tambah data buku
-![](<Cuplikan layar 2026-12-02 162819.png>)
+![](<mockup/Cuplikan layar 2026-12-02 162819.png>)
 
 ### Ubah data buku
-![](<Cuplikan layar 2026-12-02 162830.png>)
+![](<mockup/Cuplikan layar 2026-12-02 162830.png>)
 
 ### Hapus data buku
-![](<Cuplikan layar 2026-12-02 162839.png>)
+![](<mockup/Cuplikan layar 2026-12-02 162839.png>)
 
 ### Peminjaman dan pengembalian buku
-![](<Cuplikan layar 2026-12-02 162850.png>)
+![](<mockup/Cuplikan layar 2026-12-02 162850.png>)
 
 ## Use Case Diagram
 
 ### Use Case Diagram Sistem PerpusMini
-![](<Cuplikan layar 2026-12-02 163954.png>)
+![](<diagram/Cuplikan layar 2026-12-02 163954.png>)
 
 ## Contoh Output
 
 ### Tambah data buku
-![](<Cuplikan layar 2026-12-02 164629.png>)
+![](<output/Cuplikan layar 2026-12-02 164629.png>)
 
 ### Tampilkan data buku
-![](<Cuplikan layar 2026-12-02 164704.png>)
+![](<output/Cuplikan layar 2026-12-02 164704.png>)
 
 ### Ubah data buku
-![](<Cuplikan layar 2026-12-02 165148.png>)
+![](<output/Cuplikan layar 2026-12-02 165148.png>)
 
 ### Hapus data buku
-![](<Cuplikan layar 2026-12-02 165240.png>)
+![](<output/Cuplikan layar 2026-12-02 165240.png>)
 
 ### Pinjam buku
-![](<Cuplikan layar 2026-12-02 165323.png>)
+![](<output/Cuplikan layar 2026-12-02 165323.png>)
 
 ### Kembalikan buku
-![](<Cuplikan layar 2026-12-02 165425.png>)
+![](<output/Cuplikan layar 2026-12-02 165425.png>)
 
 ### Keluar aplikasi
-![](<Cuplikan layar 2026-12-02 165509.png>)
+![](<output/Cuplikan layar 2026-12-02 165509.png>)
