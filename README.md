@@ -4,7 +4,7 @@
 * **Nama:** Bryan Alaric
 * **Kelas:** X PPLG
 * **No. Absen:** 10
-* **Mata Pelajaran:** Kejuruan PPLG / KKA
+* **Mata Pelajaran:** Kejuruan PPLG 
 
 ## Deskripsi Aplikasi
 **PerpusMini** adalah aplikasi manajemen perpustakaan mini berbasis Python yang digunakan untuk mengelola data buku secara sederhana, meliputi penambahan data buku, penampilan daftar buku, pengubahan data buku, penghapusan buku, serta transaksi peminjaman dan pengembalian buku dengan validasi input ID/nomor buku, validasi status buku, dan pengecekan kapasitas buku.
